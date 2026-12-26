@@ -58,7 +58,7 @@ Building this project helped me understand:
 
 ## 👤 Author
 
-**Raman**
+**Raman Yadav**
 
 * Check out my GitHub: [@ramanyadavone](https://github.com/ramanyadavone)
 
